@@ -1,9 +1,9 @@
 # Order & Inventory Management System
 Java Console Application
 
-## 📌 Project Overview
+##  Project Overview
 
-This project is a console-based Order and Inventory Management System developed using Java and custom linked list data structures.
+This project is a console-based Order and Inventory Management System developed in Java using custom linked list data structures without using built-in collections.
 
 The system allows managing products and customer orders while automatically updating inventory levels and tracking order status.
 
@@ -11,7 +11,7 @@ The project demonstrates practical use of object-oriented programming and data s
 
 ---
 
-## ⚙️ Features
+##  Features
 
 - Add new customer orders
 - Check product availability
@@ -30,7 +30,7 @@ The system maintains separate lists for:
 
 ---
 
-## 🧱 System Structure
+##  System Structure
 
 The system is implemented using custom linked list structures:
 
@@ -41,7 +41,19 @@ The system is implemented using custom linked list structures:
 
 ---
 
-## 🛠 Technologies Used
+ Data Structures Implementation
+
+The system was implemented using custom singly linked lists without using Java built-in collections.
+
+Linked list implementations include:
+
+- Product inventory linked list
+- Current orders linked list
+- Completed orders linked list
+- Cancelled orders linked list
+##  Technologies Used
+
+---
 
 - Java
 - Object-Oriented Programming (OOP)
@@ -50,16 +62,18 @@ The system is implemented using custom linked list structures:
 
 ---
 
-## 📂 Project Files
+ Project Files
 
-- Main.java → Main program
-- Product.java → Product structure
-- Order.java → Order structure
-- OrderList.java → Linked list implementation
+Main.java → Contains the complete system implementation including:
+
+- Product class
+- Order class
+- OrderList class
+- Main program
 
 ---
 
-## 👩‍💻 My Contribution
+##  My Contribution
 
 - Implemented order and inventory management logic
 - Designed linked list data structures
@@ -68,5 +82,17 @@ The system is implemented using custom linked list structures:
 
 ---
 
-📍 University Project  
-👩‍💻 Author: Toleen Wael
+▶️ How to Run
+
+Compile the program:
+
+javac Main.java
+
+Run the program:
+
+java Main
+
+---
+
+ University Project  
+ Author: Toleen Wael
