@@ -1,26 +1,72 @@
-#  Order & Inventory Management System
+# Order & Inventory Management System
+Java Console Application
 
-##  Description
-A console-based order and inventory management system built using Java and custom linked list data structures.
+## 📌 Project Overview
 
-##  Features
+This project is a console-based Order and Inventory Management System developed using Java and custom linked list data structures.
+
+The system allows managing products and customer orders while automatically updating inventory levels and tracking order status.
+
+The project demonstrates practical use of object-oriented programming and data structures.
+
+---
+
+## ⚙️ Features
+
 - Add new customer orders
 - Check product availability
 - Automatic stock updates
-- Cancel orders with restocking
+- Cancel orders with automatic restocking
 - Complete orders
-- Separate tracking for:
-  - Current Orders
-  - Completed Orders
-  - Cancelled Orders
+- Inventory management
 
-##  Technologies Used
+### Order Tracking
+
+The system maintains separate lists for:
+
+- Current Orders
+- Completed Orders
+- Cancelled Orders
+
+---
+
+## 🧱 System Structure
+
+The system is implemented using custom linked list structures:
+
+- Product Linked List
+- Order Linked List
+- Completed Orders List
+- Cancelled Orders List
+
+---
+
+## 🛠 Technologies Used
+
 - Java
 - Object-Oriented Programming (OOP)
 - Custom Linked Lists
-- Console-based User Interface
+- Console-based Interface
 
-##  Data Structures
-- Product Linked List
-- Order Linked List
-- Multiple order tracking lists
+---
+
+## 📂 Project Files
+
+- Main.java → Main program
+- Product.java → Product structure
+- Order.java → Order structure
+- OrderList.java → Linked list implementation
+
+---
+
+## 👩‍💻 My Contribution
+
+- Implemented order and inventory management logic
+- Designed linked list data structures
+- Implemented order cancellation and completion features
+- Developed console-based user interaction
+
+---
+
+📍 University Project  
+👩‍💻 Author: Toleen Wael
